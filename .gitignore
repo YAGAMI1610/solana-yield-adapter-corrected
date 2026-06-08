@@ -2,3 +2,4 @@ target/
 .anchor/
 node_modules/
 *.so
+.github/
