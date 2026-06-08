@@ -1,0 +1,16 @@
+[package]
+name    = "yield-adapter-interface"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["lib"]
+
+[features]
+no-idl = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+default = []
+
+[dependencies]
+anchor-lang = { workspace = true }
+anchor-spl  = { workspace = true }

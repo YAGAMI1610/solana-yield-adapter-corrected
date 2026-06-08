@@ -1,0 +1,20 @@
+{
+  "__note__": "This file is a placeholder. The actual usdc_mint.json must be fetched from mainnet before running fork tests.",
+  "__instructions__": [
+    "Run the following command to clone the USDC mint account from mainnet:",
+    "  solana account EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v --output json-compact --url mainnet-beta > tests/fixtures/usdc_mint.json",
+    "",
+    "Or use the Anchor CLI mainnet fork feature which auto-clones accounts listed in Anchor.toml:",
+    "  [[test.validator.account]]",
+    "  address = \"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\"",
+    "  filename = \"tests/fixtures/usdc_mint.json\""
+  ],
+  "pubkey": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "account": {
+    "lamports": 1461600,
+    "data": ["PLACEHOLDER_BASE64_DATA_FETCH_FROM_MAINNET", "base64"],
+    "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "executable": false,
+    "rentEpoch": 0
+  }
+}

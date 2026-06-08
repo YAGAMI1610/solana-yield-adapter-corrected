@@ -1,0 +1,23 @@
+[package]
+name    = "kamino-adapter"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "kamino_adapter"
+
+[features]
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+no-entrypoint  = []
+testing        = []
+no-idl         = []
+no-log-ix-name = []
+cpi            = ["no-entrypoint"]
+default        = []
+
+[dependencies]
+solana-program = { workspace = true }
+anchor-lang             = { workspace = true }
+anchor-spl              = { workspace = true }
+yield-adapter-interface = { path = "../../crates/yield-adapter-interface" }
