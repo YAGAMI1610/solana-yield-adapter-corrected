@@ -43,3 +43,12 @@ url = "https://mainnet.helius-rpc.com/?api-key=e263f90c-27fa-4903-b626-016d879a0
 ledger = ".anchor/test-ledger"
 rpc_port = 8899
 
+
+[programs.devnet]
+dispatcher = "EUwa3u1PGoyLTznGoRfz4cZXfHht2vHTt5ib8jRMmE8"
+jupiter_adapter = "F76FjyUcP9KM6PsJGjkGvZEBMbjZDLfRLBnrsm6GPC j3"
+registry = "GUj6ecpyJCcQB5HBE2RX3mVFmPonfYyD29MWhJ7gMmY7"
+maple_adapter = "G2p3thsR4uM6W35gWq7PMz9DZGrksJDTDaK232dCGVpF"
+marginfi_adapter = "CF9MeABzWShU3DwFZhqQUujkBkc38BvxSDTUENue1LJG"
+kamino_adapter = "DV8FbFDSXFi68B96uAxeKPR2opUAnWcnwbepJuTNxfNs"
+drift_adapter = "BXKaEmUcffVeDVC18N7qHatySR1EetU7bo9RcMyLfjDt"
